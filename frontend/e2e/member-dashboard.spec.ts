@@ -8,6 +8,9 @@ async function login(page: Page, email: string) {
   await page.getByLabel("Password", { exact: true }).fill(PASSWORD);
   await page.getByRole("button", { name: /sign in|log in/i }).click();
   await page.waitForURL(/\/app/);
+  // The URL changes before the app has re-checked the new session and re-mounted the page (header included),
+  // so a click or a full page load straight away can be lost. The dashboard renders only after that check.
+  await expect(page.getByTestId("member-gym")).toBeVisible();
 }
 
 async function noHorizontalScroll(page: Page) {
