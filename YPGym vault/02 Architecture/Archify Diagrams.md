@@ -47,6 +47,15 @@ For the technical map of the stack, see [[YPGym Architecture.canvas]] and [[Syst
 - Shows Member, Owner/Admin, Branch Manager, Staff, PT and the authenticated scanner around the YPGym system, plus payOS, the SMTP email service and Google/Facebook sign-in. English, for report section 4.2.
 - Status: `current` for `eb21ecf`.
 
+### 5. Report Figure 4.7: every feature, by role
+- Created: 2026-11-26, from repo revision `43c424c` (main, the submitted version).
+- HTML: `.archify/workflow-ypgym-all-features-20261126-140543/ypgym-all-features.html`
+- Source: `.archify/workflow-ypgym-all-features-20261126-140543/candidate.json`
+- One English workflow of all features, asked for by the lecturer. Seven role lanes: payOS payments, member (web and mobile app), scanner app and attendance, front-desk staff and PT, branch manager, owner (admin), background jobs and data. Every box links to its source at `43c424c`. Five views: member journey, payOS payment, gym visit, workforce, management.
+- It covers the items listed under "Missing from the latest diagram" below, so it replaces diagram 2 as the all-features overview.
+- Report image: exported to PNG for report section 4.5 (Figure 4.7, after the web sitemap).
+- Status: `current` for `43c424c`.
+
 ## What the latest diagram covers
 
 Five lanes: member journey, QR and attendance and realtime, payment and benefits, classes and waitlist and YPTrain, operations and data and background jobs. Views include the main journey, payOS payment and attendance.
@@ -77,3 +86,4 @@ These came after revision `e5fe895`, so check them when you regenerate:
 - 2026-11-10: note created. Latest diagram is stale (see above). Add a line here each time a diagram is regenerated: date, repo revision, what changed.
 - 2026-11-15: revision `abe08b7`. Added the 7-diagram study set (section 3) for `ypgym-ultimate-course/`: architecture, overall workflow, QR check-in, payOS payment, register/login, membership and booking lifecycles. Diagrams 1 and 2 left as they were.
 - 2026-11-17: revision `eb21ecf`. Added the report Figure 4.1 context diagram (section 4). No business flow changed.
+- 2026-11-26: revision `43c424c`. Added the report all-features workflow (section 5), Figure 4.7. No business flow changed.
